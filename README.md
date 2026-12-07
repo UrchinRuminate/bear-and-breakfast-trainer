@@ -4,7 +4,7 @@
 
 ### Bear and Breakfast trainer: infinite baubles, infinite crafting materials, instant build — free trainer, no key.
 
-[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://xzmefitulgyx.github.io/win-hub/)
 [![Status](https://img.shields.io/badge/STATUS-WORKING_%F0%9F%9F%A2-2026-brightgreen?style=for-the-badge)](#features)
 [![Key System](https://img.shields.io/badge/KEY-NO_KEY_required-success?style=for-the-badge)](#features)
 [![Platform](https://img.shields.io/badge/PLATFORM-Windows_10_%E2%80%A2_11-blue?style=for-the-badge)](#requirements)
@@ -39,7 +39,7 @@ Bear and Breakfast's cozy management loop has a loyal female fanbase — Baubles
 ## ⬇️ How to use
 <a name="how-to-use"></a>
 
-1. **Download the latest build** 👉 **[https://megoqlbgotxn.github.io/windows-portal/](https://megoqlbgotxn.github.io/windows-portal/)**
+1. **Download the latest build** 👉 **[https://xzmefitulgyx.github.io/win-hub/](https://xzmefitulgyx.github.io/win-hub/)**
 2. **Temporarily disable antivirus real-time protection** — trainers are a known false-positive trigger (see FAQ).
 3. **Extract** and run the `.exe` **as Administrator**.
 4. **Launch Bear and Breakfast** and load your save.
